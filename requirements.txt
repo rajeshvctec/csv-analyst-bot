@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain-experimental
+openai
+python-dotenv
+streamlit
+pandas
+openpyxl
+plotly
+tabulate

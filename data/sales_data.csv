@@ -1,0 +1,25 @@
+Month,Region,Product,Units_Sold,Revenue,Target,Customer_Satisfaction
+Jan,North,MRI Scanner,12,1200000,1000000,4.5
+Jan,South,CT Scanner,8,640000,700000,4.2
+Jan,East,Ultrasound,25,500000,450000,4.8
+Jan,West,X-Ray,30,300000,350000,4.1
+Feb,North,MRI Scanner,15,1500000,1200000,4.6
+Feb,South,CT Scanner,10,800000,750000,4.3
+Feb,East,Ultrasound,28,560000,500000,4.7
+Feb,West,X-Ray,35,350000,380000,4.2
+Mar,North,MRI Scanner,11,1100000,1100000,4.4
+Mar,South,CT Scanner,12,960000,800000,4.5
+Mar,East,Ultrasound,30,600000,550000,4.9
+Mar,West,X-Ray,28,280000,300000,4.0
+Apr,North,MRI Scanner,18,1800000,1500000,4.7
+Apr,South,CT Scanner,9,720000,750000,4.1
+Apr,East,Ultrasound,32,640000,600000,4.8
+Apr,West,X-Ray,40,400000,420000,4.3
+May,North,MRI Scanner,20,2000000,1800000,4.8
+May,South,CT Scanner,11,880000,850000,4.4
+May,East,Ultrasound,35,700000,650000,4.9
+May,West,X-Ray,38,380000,400000,4.2
+Jun,North,MRI Scanner,22,2200000,2000000,4.9
+Jun,South,CT Scanner,14,1120000,1000000,4.6
+Jun,East,Ultrasound,40,800000,750000,4.8
+Jun,West,X-Ray,45,450000,450000,4.5
